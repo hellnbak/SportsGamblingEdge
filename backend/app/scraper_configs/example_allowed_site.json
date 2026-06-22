@@ -1,0 +1,17 @@
+{
+  "name": "Example Allowed Odds Page",
+  "url": "https://example.com/allowed-odds-page",
+  "selector_config": {
+    "row_selector": ".odds-row",
+    "sport": "nba",
+    "sportsbook": "ExampleAllowedBook",
+    "market_category": "game_market",
+    "event_id_attr": "data-event-id",
+    "market_attr": "data-market",
+    "selection_selector": ".selection",
+    "team_selector": ".team",
+    "opponent_selector": ".opponent",
+    "line_selector": ".line",
+    "odds_selector": ".odds"
+  }
+}
